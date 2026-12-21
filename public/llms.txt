@@ -1,0 +1,26 @@
+# Paycheck Budget Club
+
+> Simple paycheck-by-paycheck budget templates, working calculators, and printable savings trackers.
+
+Paycheck Budget Club provides educational budgeting templates, arithmetic calculators, and printable trackers. We do not offer personalised financial advice.
+
+## Categories
+- Paycheck Budgeting Templates: /category/paycheck-budgeting-templates
+- Savings Challenges & Trackers: /category/savings-challenges-trackers
+- Debt Payoff Plans: /category/debt-payoff-plans
+- No-Spend Challenge Ideas: /category/no-spend-challenge-ideas
+- Budgeting for Beginners: /category/budgeting-for-beginners
+
+## Articles
+- Budget by Paycheck Template for Beginners: /posts/budget-by-paycheck-template-for-beginners
+- Biweekly Budget Calculator (Free Tracker): /posts/biweekly-budget-calculator-free-tracker
+- Sinking Funds List for Gen Z: /posts/sinking-funds-list-for-gen-z
+- No-Spend January Challenge Tracker: /posts/no-spend-january-challenge-tracker
+- Debt Payoff Tracker Printable: /posts/debt-payoff-tracker-printable
+- How to Budget on $2,500 a Month (Modelled Example): /posts/how-to-budget-on-2-500-a-month-modelled-example
+- Cash Stuffing vs Digital Envelopes Compared: /posts/cash-stuffing-vs-digital-envelopes-compared
+- Savings Challenge: $1,000 in 12 Weeks Tracker: /posts/savings-challenge-1-000-in-12-weeks-tracker
+- Loud Budgeting Scripts for Saying No: /posts/loud-budgeting-scripts-for-saying-no
+- Monthly Bill Calendar Template: /posts/monthly-bill-calendar-template
+- Emergency Fund Calculator for Beginners: /posts/emergency-fund-calculator-for-beginners
+- Weekly Spending Tracker Printable: /posts/weekly-spending-tracker-printable
