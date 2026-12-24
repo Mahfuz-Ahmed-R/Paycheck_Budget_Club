@@ -1,4 +1,4 @@
-# Paycheck Budget Club
+﻿# Paycheck Budget Club
 
 > Simple paycheck-by-paycheck budget templates, working calculators, and printable savings trackers.
 
@@ -24,3 +24,8 @@ Paycheck Budget Club provides educational budgeting templates, arithmetic calcul
 - Monthly Bill Calendar Template: /posts/monthly-bill-calendar-template
 - Emergency Fund Calculator for Beginners: /posts/emergency-fund-calculator-for-beginners
 - Weekly Spending Tracker Printable: /posts/weekly-spending-tracker-printable
+
+## Sitemap & Feed
+- [XML Sitemap](https://paycheck-budget-club.pages.dev/sitemap.xml)
+- [RSS Feed](https://paycheck-budget-club.pages.dev/feed.xml)
+
